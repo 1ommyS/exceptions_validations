@@ -1,4 +1,15 @@
-package PACKAGE_NAME;
+public abstract class AbstractAnimal {
+    String name;
+    int age;
 
-public class AbstractAnimal {
+    public AbstractAnimal(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    abstract void eat();
+
+    void sleep() {
+        System.out.println("я сплю");
+    }
 }

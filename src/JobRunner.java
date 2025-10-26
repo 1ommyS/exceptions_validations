@@ -1,4 +1,11 @@
-package PACKAGE_NAME;
+public class JobRunner implements JobRunnable, JobRunnable2{
+    @Override
+    public void execute() {
+        JobRunnable.super.execute();
+    }
 
-public class JobRunner {
+    @Override
+    public void consume() {
+
+    }
 }

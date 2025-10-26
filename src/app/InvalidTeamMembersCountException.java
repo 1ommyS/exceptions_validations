@@ -1,7 +1,7 @@
 package app;
 
-public class InvalidTeamMembersCount extends RuntimeException {
-    public InvalidTeamMembersCount(String teamName) {
+public class InvalidTeamMembersCountException extends RuntimeException {
+    public InvalidTeamMembersCountException(String teamName) {
         super("Invalid team members count: " + teamName);
     }
 }

@@ -1,4 +1,7 @@
-package PACKAGE_NAME;
-
 public interface JobRunnable {
+    default void execute() {
+        consume();
+    }
+
+    void consume();
 }

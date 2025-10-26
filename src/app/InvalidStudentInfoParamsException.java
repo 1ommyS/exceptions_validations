@@ -1,11 +1,8 @@
 package app;
 
-public class CourseNumberInvalidException extends RuntimeException {
-    private String nameOfStudent;
+public class InvalidStudentInfoParamsException extends RuntimeException {
 
-    public CourseNumberInvalidException(String nameOfStudent) {
-        super("Передан некорректный курс для студента " + nameOfStudent);
+    public InvalidStudentInfoParamsException(String nameOfStudent) {
+        super("Передан некорректная информация о параметрах студента " + nameOfStudent);
     }
-
-
 }

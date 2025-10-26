@@ -1,4 +1,4 @@
-public interface JobRunnable {
+public interface JobRunnable2 {
     default void execute() {
         consume();
     }
